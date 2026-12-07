@@ -1,0 +1,11 @@
+Signals: 256 x 16384 samples @ 16000 Hz
+Average SNR before: -0.01 dB
+Average SNR after:  15.26 dB
+Average gain:       15.27 dB
+Signals improved:   256/256
+Dominant frequency within 2 Hz of the truth: 206/256
+Threshold sweep (factor: mean SNR out, mean gain, kept bins):
+     4:  14.78 dB, +14.78 dB,   33.7 bins
+     8:  15.26 dB, +15.27 dB,   16.0 bins
+    16:  13.91 dB, +13.91 dB,   11.1 bins
+    32:  12.51 dB, +12.51 dB,    7.8 bins

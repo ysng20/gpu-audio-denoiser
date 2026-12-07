@@ -1,0 +1,17 @@
+GPU: NVIDIA L4 (compute 8.9, 58 SMs)
+Dataset: 256 signals x 16384 samples @ 16000 Hz (1.02 s each, 4.19 M samples total)
+Settings: threshold 8.0 x mean power | streams 8 | block 256
+signal   0 | SNR in   0.68 dB -> out  14.41 dB (gain +13.73 dB) | dominant   405.3 Hz | kept bins 15
+signal   1 | SNR in  -3.21 dB -> out  13.44 dB (gain +16.65 dB) | dominant  1587.9 Hz | kept bins 17
+signal   2 | SNR in   3.61 dB -> out  18.01 dB (gain +14.40 dB) | dominant  1688.5 Hz | kept bins 10
+signal   3 | SNR in  -1.99 dB -> out  13.43 dB (gain +15.41 dB) | dominant   616.2 Hz | kept bins 22
+signal   4 | SNR in  -4.05 dB -> out  14.10 dB (gain +18.15 dB) | dominant  2495.1 Hz | kept bins 12
+... 251 more signals in /tmp/sweep.csv
+---------------- Summary ----------------
+Signals processed in one run: 256
+GPU pipeline time (H2D + FFT + kernels + IFFT + D2H): 3.196 ms
+GPU throughput: 1312.3 M samples/s
+Average kept frequency bins per signal: 16.0 of 8193
+Average SNR: -0.01 dB in -> 15.26 dB out (average gain 15.27 dB)
+Signals improved: 256/256
+Denoised signals written to /tmp/sweep.sig

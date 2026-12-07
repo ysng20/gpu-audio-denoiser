@@ -1,0 +1,17 @@
+GPU: NVIDIA L4 (compute 8.9, 58 SMs)
+Dataset: 256 signals x 16384 samples @ 16000 Hz (1.02 s each, 4.19 M samples total)
+Settings: threshold 16.0 x mean power | streams 4 | block 256
+signal   0 | SNR in   0.68 dB -> out  13.15 dB (gain +12.47 dB) | dominant   405.3 Hz | kept bins 11
+signal   1 | SNR in  -3.21 dB -> out  12.72 dB (gain +15.93 dB) | dominant  1587.9 Hz | kept bins 14
+signal   2 | SNR in   3.61 dB -> out  16.32 dB (gain +12.71 dB) | dominant  1688.5 Hz | kept bins 6
+signal   3 | SNR in  -1.99 dB -> out  12.16 dB (gain +14.15 dB) | dominant   616.2 Hz | kept bins 14
+signal   4 | SNR in  -4.05 dB -> out  12.66 dB (gain +16.71 dB) | dominant  2495.1 Hz | kept bins 8
+... 251 more signals in results/metrics_t16.csv
+---------------- Summary ----------------
+Signals processed in one run: 256
+GPU pipeline time (H2D + FFT + kernels + IFFT + D2H): 3.414 ms
+GPU throughput: 1228.6 M samples/s
+Average kept frequency bins per signal: 11.1 of 8193
+Average SNR: -0.01 dB in -> 13.91 dB out (average gain 13.91 dB)
+Signals improved: 256/256
+Denoised signals written to results/denoised_t16.sig

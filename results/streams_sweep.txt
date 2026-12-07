@@ -1,0 +1,4 @@
+streams 1: 4.295 ms  4.299 ms  4.295 ms  
+streams 2: 3.532 ms  3.538 ms  3.532 ms  
+streams 4: 3.419 ms  3.426 ms  3.417 ms  
+streams 8: 3.196 ms  3.215 ms  3.197 ms  

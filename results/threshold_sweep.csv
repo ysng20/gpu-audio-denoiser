@@ -1,0 +1,5 @@
+threshold_factor,mean_snr_out_db,mean_gain_db,mean_kept_bins
+4,14.78,14.78,33.7
+8,15.26,15.27,16.0
+16,13.91,13.91,11.1
+32,12.51,12.51,7.8
